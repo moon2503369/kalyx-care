@@ -171,7 +171,7 @@ public partial class MainWindow : Window
         if (Cb6.IsChecked == true)
         {
             Log("cleanmgr.exe (GUI) wird separat gestartet...");
-            try { Process.Start(new ProcessStartInfo("cleanmgr.exe") { UseShellExecute = true }); } catch (Exception ex) { Log("Fehler: " + ex.Message); }
+            try { Process.Start(new ProcessStartInfo(Path.Combine(Environment.SystemDirectory, "cleanmgr.exe")) { UseShellExecute = true }); } catch (Exception ex) { Log("Fehler: " + ex.Message); }
         }
         Log(_isGerman ? "Fertig." : "Done.");
         RunBtn.IsEnabled = true;
@@ -181,7 +181,8 @@ public partial class MainWindow : Window
     {
         try
         {
-            var psi = new ProcessStartInfo(exe, args)
+            var systemExe = Path.Combine(Environment.SystemDirectory, exe);
+            var psi = new ProcessStartInfo(systemExe, args)
             {
                 UseShellExecute = false,
                 RedirectStandardOutput = true,

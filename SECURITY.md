@@ -5,7 +5,7 @@
 - **Privileged Execution**: KalyxCare executes core maintenance tasks (DISM, SFC, CHKDSK, DNS Flush) requiring Administrator rights (`requireAdministrator` UAC manifest).
 
 ## Security Best Practices
-- **Unsigned Binaries & SmartScreen**: Community builds are currently unsigned. Always verify asset hashes and release sources before execution. Expect Windows SmartScreen warnings on first launch.
+- **Unsigned Binaries & SmartScreen**: Community builds are currently unsigned and may trigger SmartScreen. Do not bypass the warning just to run the app; prefer building from verified source. A published SHA-256 checksum detects accidental corruption but does not authenticate the publisher.
 - **Code Integrity**: Ensure binaries are built from official source commits using verified .NET 8.0 SDK toolchains.
 
 ## Release Checklist

@@ -1,6 +1,6 @@
 [Setup]
 AppName=KalyxCare
-AppVersion=1.0.0
+AppVersion=1.0.1
 DefaultDirName={pf}\KalyxCare
 DefaultGroupName=KalyxCare
 OutputDir=..\dist\installer

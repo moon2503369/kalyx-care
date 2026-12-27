@@ -154,8 +154,8 @@ public partial class MainWindow : Window
     {
         RunBtn.Content = _isGerman ? "Rundum-Pflege starten" : "Start full care";
         SmartBanner.Text = _isGerman
-            ? "SmartScreen-Hinweis: Da die .exe nicht code-signiert ist, kann Windows SmartScreen erscheinen. Klicken Sie auf 'Weitere Informationen' -> 'Trotzdem ausführen'."
-            : "SmartScreen notice: as the .exe is not code-signed, Windows SmartScreen may appear. Click 'More info' -> 'Run anyway'.";
+            ? "SmartScreen-Hinweis: Diese App ist nicht code-signiert. Starten Sie sie nur, wenn Sie ihre Herkunft unabhängig verifiziert haben."
+            : "SmartScreen notice: This app is unsigned. Run it only if you have independently verified its origin.";
     }
 
     private void Run_Click(object sender, RoutedEventArgs e)

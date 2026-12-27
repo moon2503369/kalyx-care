@@ -1,0 +1,32 @@
+# Build outputs
+/bin/
+/obj/
+**/bin/
+**/obj/
+
+# User files
+*.user
+*.suo
+*.rsuser
+.vs/
+
+# Distribution and publish
+/dist/
+/publish/
+/publish_neu/
+**/publish/
+**/publish_neu/
+*.nupkg
+*.pdb
+
+# Local logs and temp
+*.log
+*.tmp
+.env
+
+# OS junk
+Thumbs.db
+desktop.ini
+
+# Portable build output (kept for distribution, but gitignored unless needed)
+# Note: assets/ are tracked separately
